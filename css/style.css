@@ -1,0 +1,103 @@
+/* 1. Modern Reset & Variables */
+:root {
+    --bg-color: #ffffff;
+    --text-main: #333333;
+    --text-muted: #666666;
+    --link-color: #0056b3;
+    --font-stack: system-ui, -apple-system, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Mobile-First Base (Applies to all screens) */
+body {
+    font-family: var(--font-stack);
+    color: var(--text-main);
+    background-color: var(--bg-color);
+    line-height: 1.6;
+    padding: 1.5rem;
+
+    /* Keeps the resume from stretching too wide on massive monitors */
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.2;
+    margin-bottom: 0.5rem;
+}
+
+h1 {
+    font-size: 2.2rem;
+}
+h2 {
+    font-size: 1.5rem;
+    margin-top: 2rem;
+    border-bottom: 2px solid var(--text-main);
+    padding-bottom: 0.2rem;
+}
+h3 {
+    font-size: 1.2rem;
+    margin-top: 1.5rem;
+}
+
+a {
+    color: var(--link-color);
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* 3. Resume Layout (Mobile Defaults) */
+.contact-info {
+    display: flex;
+    flex-direction: column; /* Stacks links vertically on a phone */
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+    font-style: normal;
+}
+
+.job-entry header {
+    display: flex;
+    flex-direction: column; /* Stacks title and date vertically */
+    margin-bottom: 0.5rem;
+}
+
+.time-period {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.work-items {
+    padding-left: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+.work-items li {
+    margin-bottom: 0.5rem;
+}
+
+/* 4. Desktop Adjustments (Kicks in on screens wider than 600px) */
+@media (min-width: 600px) {
+    body {
+        padding: 3rem; /* Extra breathing room */
+    }
+
+    .contact-info {
+        flex-direction: row; /* Sits elements side-by-side */
+        flex-wrap: wrap;
+        gap: 1.5rem;
+    }
+
+    .job-entry header {
+        flex-direction: row; /* Title on left, date on right */
+        justify-content: space-between;
+        align-items: baseline;
+    }
+}
