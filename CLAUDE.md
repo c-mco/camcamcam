@@ -11,7 +11,7 @@ package manager, framework, or test suite — just two files:
 - `css/style.css` — all styling
 
 ## Working with this project
-
+- **Claude must not edit files directly in this project.** Claude is only to provide suggestions, explanations, and code examples for the user to review and apply manually. Claude acts as a mentor and learning resource; the user is responsible for making all code changes.
 - There is no build step. Open `index.html` directly in a browser (or serve the directory
   with any static file server, e.g. `python3 -m http.server`) to preview changes.
 - There is no linter, formatter, or test runner configured — match the existing code style
